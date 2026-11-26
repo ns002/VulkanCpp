@@ -1,6 +1,6 @@
 # VulkanCpp
 
-A proof-of-concept 3D rendering engine written in C++ using Vulkan.
+A proof-of-concept 3D rendering engine written in C++ using Vulkan. Most of the development was put in around 2022/2023 after dropping out of school, but was later patched out of it's broken state, into it's current form in early 2026. So please note that it's probably awfully out-of-date by current standards.
 
 VulkanCpp is a personal learning project focused on understanding the fundamentals of Vulkan and the inner workings of a rendering engine. Rather than building a fully featured engine, the project focuses on the core concepts required to get a rendering pipeline up and running.
 
